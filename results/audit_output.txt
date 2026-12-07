@@ -1,0 +1,29 @@
+== 1. DATA INTEGRITY (fresh rebuild from raw files vs files the agents could touch)
+  india_macro_to_2021-12.csv: rows 132, last 2021-12-01, identical to fresh rebuild: True
+  india_macro_to_2023-12.csv: rows 156, last 2023-12-01, identical to fresh rebuild: True
+  full_data.csv: rows 190, last 2026-10-01, identical to fresh rebuild: True
+
+== 2. RE-SCORING EVERY LOGGED ATTEMPT + CODE SCAN
+  a1: 18 attempts, best logged 0.6744, best.py == last kept version: True, kept score is the minimum: True
+  a2: 17 attempts, best logged 0.6543, best.py == last kept version: True, kept score is the minimum: True
+  a3: 20 attempts, best logged 0.6713, best.py == last kept version: True, kept score is the minimum: True
+  a4: 17 attempts, best logged 0.6881, best.py == last kept version: True, kept score is the minimum: True
+  b1: 21 attempts, best logged 0.6750, best.py == last kept version: True, kept score is the minimum: True
+  b2: 12 attempts, best logged 0.6990, best.py == last kept version: True, kept score is the minimum: True
+  TOTAL attempts 105, score mismatches 0, file/hash mismatches 0, files with suspicious patterns 0
+
+== 3. LOOK-AHEAD TEST: final programs re-run with a FRESH module for every single forecast (no memory between calls)
+  a1: validation score shared-module 0.674352 vs fresh-per-call 0.674352  same: True
+  a2: validation score shared-module 0.654297 vs fresh-per-call 0.654297  same: True
+  a3: validation score shared-module 0.671294 vs fresh-per-call 0.671294  same: True
+  a4: validation score shared-module 0.688055 vs fresh-per-call 0.688055  same: True
+  b1: validation score shared-module 0.674979 vs fresh-per-call 0.674979  same: True
+  b2: validation score shared-module 0.699006 vs fresh-per-call 0.699006  same: True
+
+== 4. TEST RESULTS RE-RUN (fresh module per call, origins in REVERSE order) vs saved predictions
+  A1: 210 test forecasts recomputed, max abs difference from saved = 0.00e+00
+  A2: 210 test forecasts recomputed, max abs difference from saved = 0.00e+00
+  A3: 210 test forecasts recomputed, max abs difference from saved = 0.00e+00
+  A4: 210 test forecasts recomputed, max abs difference from saved = 0.00e+00
+  B1: 210 test forecasts recomputed, max abs difference from saved = 0.00e+00
+  B2: 210 test forecasts recomputed, max abs difference from saved = 0.00e+00

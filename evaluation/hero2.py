@@ -1,0 +1,22 @@
+exec(open("figs2.py").read().split("# ---------- FIG 1")[0])
+h=3; t0=pos("2016-01-01")
+fig,ax=plt.subplots(figsize=(12,5.4))
+ax.axvspan(pd.Timestamp("2022-01-01"),dates[-1]+pd.Timedelta(days=20),color=BLUE,alpha=0.06,lw=0)
+ax.axvline(pd.Timestamp("2022-01-01"),color="#52514e",lw=1.2,ls="--")
+ax.axhspan(2,6,color="#9a9893",alpha=0.07,lw=0); ax.axhline(4,color="#9a9893",lw=1,ls=":")
+ax.text(pd.Timestamp("2016-02-01"),6.1,"RBI tolerance band 2-6%",fontsize=9,color="#52514e")
+idx=[i for i in range(t0,N-h)]
+runs=np.array([[M["LLM agent "+a][h][i] for i in idx] for a in ["A1","A2","A3","A4"]])
+td=[dates[i+h] for i in idx]
+ax.fill_between(td,runs.min(0),runs.max(0),color=BLUE,alpha=0.18,lw=0,label="range of the 4 agents")
+ax.plot(td,runs.mean(0),color=BLUE,lw=2.2,label="LLM agents' forecast, made 3 months earlier")
+s=pd.Series(off[t0:],index=dates[t0:]).interpolate(limit_area="inside")
+ax.plot(s.index,s.values,color="#0b0b0b",lw=2.6,label="actual CPI inflation")
+ax.set_ylim(-0.5,9.8); ax.set_xlim(pd.Timestamp("2016-01-01"),pd.Timestamp("2027-01-01"))
+ax.set_ylabel("India CPI inflation, year-on-year %",fontsize=10)
+ax.text(pd.Timestamp("2018-09-01"),9.1,"What the agents could see (to Dec 2021)",fontsize=11.5,fontweight="bold",color="#52514e",ha="center")
+ax.text(pd.Timestamp("2024-06-01"),9.1,"Unseen test: Jan 2022 - Oct 2026",fontsize=11.5,fontweight="bold",color=BLUE,ha="center")
+for d,y,t in [("2022-04-01",8.4,"Ukraine shock"),("2025-10-01",-0.2,"2025 low (0.25%)"),("2026-03-01",7.4,"Iran-war oil shock")]:
+    ax.annotate(t,(pd.Timestamp(d),s.get(pd.Timestamp(d),y)),xytext=(pd.Timestamp(d),y),fontsize=9,ha="center",color="#0b0b0b",arrowprops=dict(arrowstyle="-",color="#9a9893",lw=0.8))
+ax.legend(loc="upper left",bbox_to_anchor=(0.0,0.9),fontsize=9,frameon=False)
+plt.tight_layout(); plt.savefig(O+"fig_hero.png",dpi=170); plt.close(); print("ok")

@@ -1,0 +1,241 @@
+model,h,vs,diff,p
+LLM agent ensemble (mean of runs),1,AR (BIC),-1.0,0.0005087596235837655
+LLM agent ensemble (mean of runs),1,"ARIMA(1,0,1)",-1.0,0.0023558327922397204
+LLM agent ensemble (mean of runs),1,VAR(2),-1.0,0.0005060516838422124
+LLM agent ensemble (mean of runs),1,Ridge (macro vars),-1.0,0.002233685537337271
+LLM agent ensemble (mean of runs),1,Average of 5 benchmarks,-1.0,0.0013697326409198851
+LLM agent ensemble (mean of runs),1,SARIMA airline on CPI index [best],-1.0,0.48107215959026894
+LLM agent ensemble (mean of runs),1,12-month average (Atkeson-Ohanian),-1.0,1.43595391577378e-07
+LLM agent ensemble (mean of runs),1,Random forest,-1.0,0.0024398855476079895
+LLM agent ensemble (mean of runs),1,Gradient boosting,-1.0,0.00671363447631057
+LLM agent ensemble (mean of runs),1,Constant 4% (RBI target),-1.0,5.566008765001129e-09
+LLM agent ensemble (mean of runs),1,Random walk,-1.0,0.0005384250363809073
+LLM agent ensemble (mean of runs),1,Random-search agent (static),-1.0,0.010083839337696077
+LLM agent ensemble (mean of runs),3,AR (BIC),-1.0,0.057852718460834396
+LLM agent ensemble (mean of runs),3,"ARIMA(1,0,1)",-1.0,0.05936722824215823
+LLM agent ensemble (mean of runs),3,VAR(2),-1.0,0.01137532921098261
+LLM agent ensemble (mean of runs),3,Ridge (macro vars),-1.0,0.007223109332629596
+LLM agent ensemble (mean of runs),3,Average of 5 benchmarks,-1.0,0.015233869451487969
+LLM agent ensemble (mean of runs),3,SARIMA airline on CPI index [best],-1.0,0.5695259485179287
+LLM agent ensemble (mean of runs),3,12-month average (Atkeson-Ohanian),-1.0,0.0418554364886099
+LLM agent ensemble (mean of runs),3,Random forest,-1.0,0.01578277747513357
+LLM agent ensemble (mean of runs),3,Gradient boosting,-1.0,0.008598497677696049
+LLM agent ensemble (mean of runs),3,Constant 4% (RBI target),-1.0,0.0081656701835362
+LLM agent ensemble (mean of runs),3,Random walk,-1.0,0.0036525850859032705
+LLM agent ensemble (mean of runs),3,Random-search agent (static),-1.0,0.016082715980928475
+LLM agent ensemble (mean of runs),6,AR (BIC),-1.0,0.317773635125284
+LLM agent ensemble (mean of runs),6,"ARIMA(1,0,1)",-1.0,0.39407606126396777
+LLM agent ensemble (mean of runs),6,VAR(2),-1.0,0.37639306413454565
+LLM agent ensemble (mean of runs),6,Ridge (macro vars),-1.0,0.18294671008255814
+LLM agent ensemble (mean of runs),6,Average of 5 benchmarks,-1.0,0.31696865542321984
+LLM agent ensemble (mean of runs),6,SARIMA airline on CPI index [best],-1.0,0.5697720962983679
+LLM agent ensemble (mean of runs),6,12-month average (Atkeson-Ohanian),-1.0,0.1136558606170528
+LLM agent ensemble (mean of runs),6,Random forest,-1.0,0.23324273729820755
+LLM agent ensemble (mean of runs),6,Gradient boosting,-1.0,0.12374384486978385
+LLM agent ensemble (mean of runs),6,Constant 4% (RBI target),-1.0,0.09506571553705001
+LLM agent ensemble (mean of runs),6,Random walk,-1.0,0.101106480293645
+LLM agent ensemble (mean of runs),6,Random-search agent (static),-1.0,0.3375007305038591
+LLM agent ensemble (mean of runs),12,AR (BIC),-1.0,0.3007724649547179
+LLM agent ensemble (mean of runs),12,"ARIMA(1,0,1)",-1.0,0.4402603614427312
+LLM agent ensemble (mean of runs),12,VAR(2),-1.0,0.45959629912026134
+LLM agent ensemble (mean of runs),12,Ridge (macro vars),-1.0,0.22181909676942535
+LLM agent ensemble (mean of runs),12,Average of 5 benchmarks,-1.0,0.4479761046695869
+LLM agent ensemble (mean of runs),12,SARIMA airline on CPI index,-1.0,0.4022069308846703
+LLM agent ensemble (mean of runs),12,12-month average (Atkeson-Ohanian),-1.0,0.1422011610283953
+LLM agent ensemble (mean of runs),12,Random forest [best],-1.0,0.7389106472092162
+LLM agent ensemble (mean of runs),12,Gradient boosting,-1.0,
+LLM agent ensemble (mean of runs),12,Constant 4% (RBI target),-1.0,0.16328936631259827
+LLM agent ensemble (mean of runs),12,Random walk,-1.0,0.11608899357217961
+LLM agent ensemble (mean of runs),12,Random-search agent (static),-1.0,0.4669458710975496
+LLM agent A1,1,AR (BIC),-1.0,0.0013211913117257001
+LLM agent A1,1,"ARIMA(1,0,1)",-1.0,0.010127204563374459
+LLM agent A1,1,VAR(2),-1.0,0.0019161353774026502
+LLM agent A1,1,Ridge (macro vars),-1.0,0.0031258233600992558
+LLM agent A1,1,Average of 5 benchmarks,-1.0,0.002853849229168537
+LLM agent A1,1,SARIMA airline on CPI index [best],1.0,0.5877507960354469
+LLM agent A1,1,12-month average (Atkeson-Ohanian),-1.0,2.2457677339993154e-07
+LLM agent A1,1,Random forest,-1.0,0.006529091936439357
+LLM agent A1,1,Gradient boosting,-1.0,0.013272834473615935
+LLM agent A1,1,Constant 4% (RBI target),-1.0,7.0655226114269e-09
+LLM agent A1,1,Random walk,-1.0,0.0004081345645570167
+LLM agent A1,1,Random-search agent (static),-1.0,0.1166734516030341
+LLM agent A1,3,AR (BIC),-1.0,0.06881958082443229
+LLM agent A1,3,"ARIMA(1,0,1)",-1.0,0.07375223849224577
+LLM agent A1,3,VAR(2),-1.0,0.020068495650658935
+LLM agent A1,3,Ridge (macro vars),-1.0,0.008365517083812612
+LLM agent A1,3,Average of 5 benchmarks,-1.0,0.02119270361603487
+LLM agent A1,3,SARIMA airline on CPI index [best],-1.0,0.8868077521853053
+LLM agent A1,3,12-month average (Atkeson-Ohanian),-1.0,0.04193767146795313
+LLM agent A1,3,Random forest,-1.0,0.01625818854372363
+LLM agent A1,3,Gradient boosting,-1.0,0.008357573692576503
+LLM agent A1,3,Constant 4% (RBI target),-1.0,0.010731290074983857
+LLM agent A1,3,Random walk,-1.0,0.006540597477437959
+LLM agent A1,3,Random-search agent (static),-1.0,0.1011441928358896
+LLM agent A1,6,AR (BIC),-1.0,0.4152365206362765
+LLM agent A1,6,"ARIMA(1,0,1)",-1.0,0.4743705739991313
+LLM agent A1,6,VAR(2),-1.0,0.46330521376937894
+LLM agent A1,6,Ridge (macro vars),-1.0,0.260452101532318
+LLM agent A1,6,Average of 5 benchmarks,-1.0,0.4202726891833337
+LLM agent A1,6,SARIMA airline on CPI index [best],-1.0,0.8063747816033369
+LLM agent A1,6,12-month average (Atkeson-Ohanian),-1.0,0.15685282300154268
+LLM agent A1,6,Random forest,-1.0,0.3206016323642469
+LLM agent A1,6,Gradient boosting,-1.0,0.17884683924631117
+LLM agent A1,6,Constant 4% (RBI target),-1.0,0.15623424470374192
+LLM agent A1,6,Random walk,-1.0,0.16807367672518758
+LLM agent A1,6,Random-search agent (static),-1.0,0.49020465846481454
+LLM agent A1,12,AR (BIC),-1.0,0.3661537140131337
+LLM agent A1,12,"ARIMA(1,0,1)",-1.0,0.48460045563209553
+LLM agent A1,12,VAR(2),-1.0,0.5143048272242225
+LLM agent A1,12,Ridge (macro vars),-1.0,0.31545821808132546
+LLM agent A1,12,Average of 5 benchmarks,-1.0,0.5048859101183472
+LLM agent A1,12,SARIMA airline on CPI index,-1.0,0.4449740524774133
+LLM agent A1,12,12-month average (Atkeson-Ohanian),-1.0,0.19921335052163336
+LLM agent A1,12,Random forest [best],-1.0,0.803222787682252
+LLM agent A1,12,Gradient boosting,-1.0,0.03565618718093755
+LLM agent A1,12,Constant 4% (RBI target),-1.0,
+LLM agent A1,12,Random walk,-1.0,0.135768160717467
+LLM agent A1,12,Random-search agent (static),-1.0,0.5188889271144106
+LLM agent A2,1,AR (BIC),-1.0,0.0015197171857290748
+LLM agent A2,1,"ARIMA(1,0,1)",-1.0,0.00555674363088321
+LLM agent A2,1,VAR(2),-1.0,0.0007171156940095624
+LLM agent A2,1,Ridge (macro vars),-1.0,0.005194394159032445
+LLM agent A2,1,Average of 5 benchmarks,-1.0,0.0032235282929258258
+LLM agent A2,1,SARIMA airline on CPI index [best],1.0,0.7639405721713266
+LLM agent A2,1,12-month average (Atkeson-Ohanian),-1.0,2.1349850132246218e-07
+LLM agent A2,1,Random forest,-1.0,0.006189110796898323
+LLM agent A2,1,Gradient boosting,-1.0,0.011737483473453603
+LLM agent A2,1,Constant 4% (RBI target),-1.0,6.339604841087976e-09
+LLM agent A2,1,Random walk,-1.0,0.0012801402086355385
+LLM agent A2,1,Random-search agent (static),-1.0,0.05851447493730744
+LLM agent A2,3,AR (BIC),-1.0,0.09675792626916291
+LLM agent A2,3,"ARIMA(1,0,1)",-1.0,0.08764921347205212
+LLM agent A2,3,VAR(2),-1.0,0.01554918210104339
+LLM agent A2,3,Ridge (macro vars),-1.0,0.019276252025681062
+LLM agent A2,3,Average of 5 benchmarks,-1.0,0.0316650448899467
+LLM agent A2,3,SARIMA airline on CPI index [best],-1.0,0.861574827352753
+LLM agent A2,3,12-month average (Atkeson-Ohanian),-1.0,0.051780841342415895
+LLM agent A2,3,Random forest,-1.0,0.034025706822028656
+LLM agent A2,3,Gradient boosting,-1.0,0.01808624196688946
+LLM agent A2,3,Constant 4% (RBI target),-1.0,0.010441191945038009
+LLM agent A2,3,Random walk,-1.0,0.006194416041214179
+LLM agent A2,3,Random-search agent (static),-1.0,0.030205019965819258
+LLM agent A2,6,AR (BIC),-1.0,0.38995051949735093
+LLM agent A2,6,"ARIMA(1,0,1)",-1.0,0.45154651725193595
+LLM agent A2,6,VAR(2),-1.0,0.43639607986917395
+LLM agent A2,6,Ridge (macro vars),-1.0,0.24838670592917977
+LLM agent A2,6,Average of 5 benchmarks,-1.0,0.3933834173960282
+LLM agent A2,6,SARIMA airline on CPI index [best],-1.0,0.6801709629301844
+LLM agent A2,6,12-month average (Atkeson-Ohanian),-1.0,0.14899127646096733
+LLM agent A2,6,Random forest,-1.0,0.2990694118494097
+LLM agent A2,6,Gradient boosting,-1.0,0.1790457597516315
+LLM agent A2,6,Constant 4% (RBI target),-1.0,0.12251950857220417
+LLM agent A2,6,Random walk,-1.0,0.1360227079878964
+LLM agent A2,6,Random-search agent (static),-1.0,0.43955623057057225
+LLM agent A2,12,AR (BIC),-1.0,0.29661472546685763
+LLM agent A2,12,"ARIMA(1,0,1)",-1.0,0.43331845617964926
+LLM agent A2,12,VAR(2),-1.0,0.4509604097813771
+LLM agent A2,12,Ridge (macro vars),-1.0,0.2213046007291255
+LLM agent A2,12,Average of 5 benchmarks,-1.0,0.4382157166668015
+LLM agent A2,12,SARIMA airline on CPI index,-1.0,0.39630254662019593
+LLM agent A2,12,12-month average (Atkeson-Ohanian),-1.0,0.13133574310550933
+LLM agent A2,12,Random forest [best],-1.0,0.6979465303684753
+LLM agent A2,12,Gradient boosting,-1.0,
+LLM agent A2,12,Constant 4% (RBI target),-1.0,0.2361506635382855
+LLM agent A2,12,Random walk,-1.0,0.11697308898548187
+LLM agent A2,12,Random-search agent (static),-1.0,0.4588958747603591
+LLM agent A3,1,AR (BIC),-1.0,0.0007764148361284473
+LLM agent A3,1,"ARIMA(1,0,1)",-1.0,0.0023223408947876667
+LLM agent A3,1,VAR(2),-1.0,0.0006317204649775032
+LLM agent A3,1,Ridge (macro vars),-1.0,0.0032772467768311664
+LLM agent A3,1,Average of 5 benchmarks,-1.0,0.002113684464701615
+LLM agent A3,1,SARIMA airline on CPI index [best],-1.0,0.13587748835418645
+LLM agent A3,1,12-month average (Atkeson-Ohanian),-1.0,1.0498503200118137e-07
+LLM agent A3,1,Random forest,-1.0,0.002421319932367938
+LLM agent A3,1,Gradient boosting,-1.0,0.006953668983501249
+LLM agent A3,1,Constant 4% (RBI target),-1.0,5.143589998368725e-09
+LLM agent A3,1,Random walk,-1.0,0.0011841095209084163
+LLM agent A3,1,Random-search agent (static),-1.0,0.02351306741404846
+LLM agent A3,3,AR (BIC),-1.0,0.04445338126870624
+LLM agent A3,3,"ARIMA(1,0,1)",-1.0,0.04779922644397838
+LLM agent A3,3,VAR(2),-1.0,0.008464079291304882
+LLM agent A3,3,Ridge (macro vars),-1.0,0.0038943619717481948
+LLM agent A3,3,Average of 5 benchmarks,-1.0,0.010664850672307047
+LLM agent A3,3,SARIMA airline on CPI index [best],-1.0,0.5482480295182051
+LLM agent A3,3,12-month average (Atkeson-Ohanian),-1.0,0.038221271021511294
+LLM agent A3,3,Random forest,-1.0,0.012875533738298195
+LLM agent A3,3,Gradient boosting,-1.0,0.006609669833183673
+LLM agent A3,3,Constant 4% (RBI target),-1.0,0.006857200353844739
+LLM agent A3,3,Random walk,-1.0,0.006414506189004188
+LLM agent A3,3,Random-search agent (static),-1.0,0.022017226560039793
+LLM agent A3,6,AR (BIC),-1.0,0.21525099301998174
+LLM agent A3,6,"ARIMA(1,0,1)",-1.0,0.3127351258813955
+LLM agent A3,6,VAR(2),-1.0,0.2893061144924012
+LLM agent A3,6,Ridge (macro vars),-1.0,0.10199422138551295
+LLM agent A3,6,Average of 5 benchmarks,-1.0,0.2083693074376345
+LLM agent A3,6,SARIMA airline on CPI index [best],-1.0,0.40990839910457266
+LLM agent A3,6,12-month average (Atkeson-Ohanian),-1.0,0.0726550526873353
+LLM agent A3,6,Random forest,-1.0,0.1452478552449954
+LLM agent A3,6,Gradient boosting,-1.0,0.06405337537472944
+LLM agent A3,6,Constant 4% (RBI target),-1.0,0.06215741453699608
+LLM agent A3,6,Random walk,-1.0,0.06430422594917351
+LLM agent A3,6,Random-search agent (static),-1.0,0.18673587558758542
+LLM agent A3,12,AR (BIC),-1.0,0.17858824376912485
+LLM agent A3,12,"ARIMA(1,0,1)",-1.0,0.36507368143943664
+LLM agent A3,12,VAR(2),-1.0,0.35760005657662064
+LLM agent A3,12,Ridge (macro vars),-1.0,0.07037155388642802
+LLM agent A3,12,Average of 5 benchmarks,-1.0,0.3377901392492837
+LLM agent A3,12,SARIMA airline on CPI index,-1.0,0.3285800508286054
+LLM agent A3,12,12-month average (Atkeson-Ohanian),-1.0,0.0570342333528282
+LLM agent A3,12,Random forest [best],-1.0,
+LLM agent A3,12,Gradient boosting,-1.0,
+LLM agent A3,12,Constant 4% (RBI target),-1.0,0.46888973097602427
+LLM agent A3,12,Random walk,-1.0,0.08020767100447102
+LLM agent A3,12,Random-search agent (static),-1.0,0.37152334893278205
+LLM agent A4,1,AR (BIC),-1.0,0.0012430763005473189
+LLM agent A4,1,"ARIMA(1,0,1)",-1.0,0.0036178745495276665
+LLM agent A4,1,VAR(2),-1.0,0.0007088597099016436
+LLM agent A4,1,Ridge (macro vars),-1.0,0.004473842046798238
+LLM agent A4,1,Average of 5 benchmarks,-1.0,0.0027438236566363905
+LLM agent A4,1,SARIMA airline on CPI index [best],-1.0,0.35224568006492163
+LLM agent A4,1,12-month average (Atkeson-Ohanian),-1.0,1.5062969227486178e-07
+LLM agent A4,1,Random forest,-1.0,0.003744716050314123
+LLM agent A4,1,Gradient boosting,-1.0,0.008650674915938072
+LLM agent A4,1,Constant 4% (RBI target),-1.0,5.813398429310723e-09
+LLM agent A4,1,Random walk,-1.0,0.00117419570441335
+LLM agent A4,1,Random-search agent (static),-1.0,0.026654795442441648
+LLM agent A4,3,AR (BIC),-1.0,0.07885937083536776
+LLM agent A4,3,"ARIMA(1,0,1)",-1.0,0.07732762705997787
+LLM agent A4,3,VAR(2),-1.0,0.015064398106451105
+LLM agent A4,3,Ridge (macro vars),-1.0,0.013278135359621412
+LLM agent A4,3,Average of 5 benchmarks,-1.0,0.025078403869522425
+LLM agent A4,3,SARIMA airline on CPI index [best],-1.0,0.7212721299014397
+LLM agent A4,3,12-month average (Atkeson-Ohanian),-1.0,0.0504883764552686
+LLM agent A4,3,Random forest,-1.0,0.02094349448626809
+LLM agent A4,3,Gradient boosting,-1.0,0.010951971505298808
+LLM agent A4,3,Constant 4% (RBI target),-1.0,0.00852714070704419
+LLM agent A4,3,Random walk,-1.0,0.0045736540391521086
+LLM agent A4,3,Random-search agent (static),-1.0,0.011846382745589246
+LLM agent A4,6,AR (BIC),-1.0,0.3296541867656142
+LLM agent A4,6,"ARIMA(1,0,1)",-1.0,0.4061054543388687
+LLM agent A4,6,VAR(2),-1.0,0.3862754042634515
+LLM agent A4,6,Ridge (macro vars),-1.0,0.19006953369848434
+LLM agent A4,6,Average of 5 benchmarks,-1.0,0.33061401679123925
+LLM agent A4,6,SARIMA airline on CPI index [best],-1.0,0.6044241927861602
+LLM agent A4,6,12-month average (Atkeson-Ohanian),-1.0,0.11811638977945038
+LLM agent A4,6,Random forest,-1.0,0.24267007685962527
+LLM agent A4,6,Gradient boosting,-1.0,0.13020379653404035
+LLM agent A4,6,Constant 4% (RBI target),-1.0,0.09175737281859098
+LLM agent A4,6,Random walk,-1.0,0.1043025411616485
+LLM agent A4,6,Random-search agent (static),-1.0,0.3589821950909704
+LLM agent A4,12,AR (BIC),-1.0,0.398626138104587
+LLM agent A4,12,"ARIMA(1,0,1)",-1.0,0.5178242465703258
+LLM agent A4,12,VAR(2),-1.0,0.5639395896541548
+LLM agent A4,12,Ridge (macro vars),-1.0,0.4004905226945501
+LLM agent A4,12,Average of 5 benchmarks,-1.0,0.5564540062118382
+LLM agent A4,12,SARIMA airline on CPI index,-1.0,0.4737035097563371
+LLM agent A4,12,12-month average (Atkeson-Ohanian),-1.0,0.2086952420155035
+LLM agent A4,12,Random forest [best],1.0,0.8940110283659151
+LLM agent A4,12,Gradient boosting,-1.0,
+LLM agent A4,12,Constant 4% (RBI target),-1.0,0.36105452489408285
+LLM agent A4,12,Random walk,-1.0,0.14783936461299207
+LLM agent A4,12,Random-search agent (static),-1.0,0.5668691530399725

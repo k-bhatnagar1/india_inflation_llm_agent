@@ -1,0 +1,301 @@
+window,h,n,model,rel_rmse
+Validation 2017-21,1,57,Random walk,1.0
+Validation 2017-21,1,57,AR (BIC),0.9736685538972704
+Validation 2017-21,1,57,"ARIMA(1,0,1)",0.9389765883525163
+Validation 2017-21,1,57,VAR(2),1.1265160465336153
+Validation 2017-21,1,57,Ridge (macro vars),1.036677875841748
+Validation 2017-21,1,57,Seasonal base-effect (SBE),0.7176743457269248
+Validation 2017-21,1,57,Average of 5 benchmarks,0.9646514787645544
+Validation 2017-21,1,57,Random-search agent (static),
+Validation 2017-21,1,57,Random-search agent (adaptive),
+Validation 2017-21,1,57,SARIMA airline on CPI index,0.7242728021921325
+Validation 2017-21,1,57,Unobserved components (local level),1.0000000000248774
+Validation 2017-21,1,57,12-month average (Atkeson-Ohanian),1.9806184240790505
+Validation 2017-21,1,57,Random forest,1.0187170667730592
+Validation 2017-21,1,57,Gradient boosting,1.048257253983009
+Validation 2017-21,1,57,Constant 4% (RBI target),2.1669141161100587
+Validation 2017-21,1,57,LLM agent A1,0.666125839115249
+Validation 2017-21,1,57,LLM agent A2,0.6236254499410864
+Validation 2017-21,1,57,LLM agent A3,0.6273680716648126
+Validation 2017-21,1,57,LLM agent A4,0.6287643349986677
+Validation 2017-21,1,57,LLM agent ensemble (mean of runs),0.6260188779694393
+Validation 2017-21,3,55,Random walk,1.0
+Validation 2017-21,3,55,AR (BIC),0.9656749205681168
+Validation 2017-21,3,55,"ARIMA(1,0,1)",0.9563742103158009
+Validation 2017-21,3,55,VAR(2),1.3086908368672294
+Validation 2017-21,3,55,Ridge (macro vars),1.110622440625056
+Validation 2017-21,3,55,Seasonal base-effect (SBE),0.7978494039541869
+Validation 2017-21,3,55,Average of 5 benchmarks,0.9970674212377058
+Validation 2017-21,3,55,Random-search agent (static),
+Validation 2017-21,3,55,Random-search agent (adaptive),
+Validation 2017-21,3,55,SARIMA airline on CPI index,0.821335652845609
+Validation 2017-21,3,55,Unobserved components (local level),0.9999999999968231
+Validation 2017-21,3,55,12-month average (Atkeson-Ohanian),1.251241490920271
+Validation 2017-21,3,55,Random forest,1.0760637202799817
+Validation 2017-21,3,55,Gradient boosting,1.1465632376728794
+Validation 2017-21,3,55,Constant 4% (RBI target),1.1805480977388927
+Validation 2017-21,3,55,LLM agent A1,0.7023797480132092
+Validation 2017-21,3,55,LLM agent A2,0.6953808697642725
+Validation 2017-21,3,55,LLM agent A3,0.7271331488050251
+Validation 2017-21,3,55,LLM agent A4,0.7235088365401865
+Validation 2017-21,3,55,LLM agent ensemble (mean of runs),0.7030666675146887
+Validation 2017-21,6,52,Random walk,1.0
+Validation 2017-21,6,52,AR (BIC),1.010445508363407
+Validation 2017-21,6,52,"ARIMA(1,0,1)",0.8705707374149751
+Validation 2017-21,6,52,VAR(2),1.3662073426874033
+Validation 2017-21,6,52,Ridge (macro vars),1.034346968991406
+Validation 2017-21,6,52,Seasonal base-effect (SBE),0.9167231460058085
+Validation 2017-21,6,52,Average of 5 benchmarks,0.9069047680927455
+Validation 2017-21,6,52,Random-search agent (static),
+Validation 2017-21,6,52,Random-search agent (adaptive),
+Validation 2017-21,6,52,SARIMA airline on CPI index,0.8054362497928649
+Validation 2017-21,6,52,Unobserved components (local level),0.999999999993703
+Validation 2017-21,6,52,12-month average (Atkeson-Ohanian),1.0183895357459023
+Validation 2017-21,6,52,Random forest,1.0044736916737074
+Validation 2017-21,6,52,Gradient boosting,0.9293089802297012
+Validation 2017-21,6,52,Constant 4% (RBI target),0.9121911496597942
+Validation 2017-21,6,52,LLM agent A1,0.6618698547681398
+Validation 2017-21,6,52,LLM agent A2,0.6599572185431695
+Validation 2017-21,6,52,LLM agent A3,0.6772536572231395
+Validation 2017-21,6,52,LLM agent A4,0.7002702379692171
+Validation 2017-21,6,52,LLM agent ensemble (mean of runs),0.6649389640875454
+Validation 2017-21,12,46,Random walk,1.0
+Validation 2017-21,12,46,AR (BIC),0.9112639581345374
+Validation 2017-21,12,46,"ARIMA(1,0,1)",0.7451886345210639
+Validation 2017-21,12,46,VAR(2),2.691479385758957
+Validation 2017-21,12,46,Ridge (macro vars),0.8951022065206532
+Validation 2017-21,12,46,Seasonal base-effect (SBE),1.0025393557375342
+Validation 2017-21,12,46,Average of 5 benchmarks,0.9301677093850692
+Validation 2017-21,12,46,Random-search agent (static),
+Validation 2017-21,12,46,Random-search agent (adaptive),
+Validation 2017-21,12,46,SARIMA airline on CPI index,0.7824018822066374
+Validation 2017-21,12,46,Unobserved components (local level),0.9999999999963393
+Validation 2017-21,12,46,12-month average (Atkeson-Ohanian),0.7841837102504177
+Validation 2017-21,12,46,Random forest,0.8839275004457002
+Validation 2017-21,12,46,Gradient boosting,0.9320261503525437
+Validation 2017-21,12,46,Constant 4% (RBI target),0.6951982395334091
+Validation 2017-21,12,46,LLM agent A1,0.6677984647968208
+Validation 2017-21,12,46,LLM agent A2,0.640378786926992
+Validation 2017-21,12,46,LLM agent A3,0.6572993839473417
+Validation 2017-21,12,46,LLM agent A4,0.703550111700416
+Validation 2017-21,12,46,LLM agent ensemble (mean of runs),0.6608366526728313
+Full test 2022-Oct 2026,1,57,Random walk,1.0
+Full test 2022-Oct 2026,1,57,AR (BIC),0.9336957255240259
+Full test 2022-Oct 2026,1,57,"ARIMA(1,0,1)",0.9118611489150044
+Full test 2022-Oct 2026,1,57,VAR(2),0.9954085110059183
+Full test 2022-Oct 2026,1,57,Ridge (macro vars),0.9433814182459966
+Full test 2022-Oct 2026,1,57,Seasonal base-effect (SBE),0.7825608322321562
+Full test 2022-Oct 2026,1,57,Average of 5 benchmarks,0.9341863333155661
+Full test 2022-Oct 2026,1,57,Random-search agent (static),0.7808013793047048
+Full test 2022-Oct 2026,1,57,Random-search agent (adaptive),0.7847890816105654
+Full test 2022-Oct 2026,1,57,SARIMA airline on CPI index,0.6918435833243943
+Full test 2022-Oct 2026,1,57,Unobserved components (local level),1.0000000000093816
+Full test 2022-Oct 2026,1,57,12-month average (Atkeson-Ohanian),1.9553653849251242
+Full test 2022-Oct 2026,1,57,Random forest,0.945003191938008
+Full test 2022-Oct 2026,1,57,Gradient boosting,0.973389638474158
+Full test 2022-Oct 2026,1,57,Constant 4% (RBI target),2.548635467635393
+Full test 2022-Oct 2026,1,57,LLM agent A1,0.7185772203627495
+Full test 2022-Oct 2026,1,57,LLM agent A2,0.6996523066196658
+Full test 2022-Oct 2026,1,57,LLM agent A3,0.661109788130086
+Full test 2022-Oct 2026,1,57,LLM agent A4,0.6742077073192153
+Full test 2022-Oct 2026,1,57,LLM agent ensemble (mean of runs),0.6758590437259708
+Full test 2022-Oct 2026,3,55,Random walk,1.0
+Full test 2022-Oct 2026,3,55,AR (BIC),0.9589809816330314
+Full test 2022-Oct 2026,3,55,"ARIMA(1,0,1)",0.9795267749531065
+Full test 2022-Oct 2026,3,55,VAR(2),1.0420816335522756
+Full test 2022-Oct 2026,3,55,Ridge (macro vars),1.0126542841955999
+Full test 2022-Oct 2026,3,55,Seasonal base-effect (SBE),0.8754889074624446
+Full test 2022-Oct 2026,3,55,Average of 5 benchmarks,0.9693348222560887
+Full test 2022-Oct 2026,3,55,Random-search agent (static),0.8587080778510142
+Full test 2022-Oct 2026,3,55,Random-search agent (adaptive),0.8603904311727226
+Full test 2022-Oct 2026,3,55,SARIMA airline on CPI index,0.7400106025180416
+Full test 2022-Oct 2026,3,55,Unobserved components (local level),0.9999999999930889
+Full test 2022-Oct 2026,3,55,12-month average (Atkeson-Ohanian),1.2512315850210005
+Full test 2022-Oct 2026,3,55,Random forest,1.039316549152471
+Full test 2022-Oct 2026,3,55,Gradient boosting,1.1377365934149481
+Full test 2022-Oct 2026,3,55,Constant 4% (RBI target),1.404585631171924
+Full test 2022-Oct 2026,3,55,LLM agent A1,0.731767287043681
+Full test 2022-Oct 2026,3,55,LLM agent A2,0.7297706589674748
+Full test 2022-Oct 2026,3,55,LLM agent A3,0.718978646081643
+Full test 2022-Oct 2026,3,55,LLM agent A4,0.7233374604074336
+Full test 2022-Oct 2026,3,55,LLM agent ensemble (mean of runs),0.7148380687977767
+Full test 2022-Oct 2026,6,52,Random walk,1.0
+Full test 2022-Oct 2026,6,52,AR (BIC),0.9103462908249185
+Full test 2022-Oct 2026,6,52,"ARIMA(1,0,1)",0.9247428373782232
+Full test 2022-Oct 2026,6,52,VAR(2),0.9240662994507012
+Full test 2022-Oct 2026,6,52,Ridge (macro vars),0.9693237030099502
+Full test 2022-Oct 2026,6,52,Seasonal base-effect (SBE),0.9208056014608786
+Full test 2022-Oct 2026,6,52,Average of 5 benchmarks,0.8972340774296631
+Full test 2022-Oct 2026,6,52,Random-search agent (static),0.8329093611698252
+Full test 2022-Oct 2026,6,52,Random-search agent (adaptive),0.8299544558295322
+Full test 2022-Oct 2026,6,52,SARIMA airline on CPI index,0.7483874282414057
+Full test 2022-Oct 2026,6,52,Unobserved components (local level),0.9999999999998956
+Full test 2022-Oct 2026,6,52,12-month average (Atkeson-Ohanian),1.0981099287083895
+Full test 2022-Oct 2026,6,52,Random forest,0.9427372160549327
+Full test 2022-Oct 2026,6,52,Gradient boosting,1.0060540404530944
+Full test 2022-Oct 2026,6,52,Constant 4% (RBI target),1.0630124344144423
+Full test 2022-Oct 2026,6,52,LLM agent A1,0.7165343116237531
+Full test 2022-Oct 2026,6,52,LLM agent A2,0.6832671112874176
+Full test 2022-Oct 2026,6,52,LLM agent A3,0.6623079870599802
+Full test 2022-Oct 2026,6,52,LLM agent A4,0.6766503471321137
+Full test 2022-Oct 2026,6,52,LLM agent ensemble (mean of runs),0.6726171178257346
+Full test 2022-Oct 2026,12,46,Random walk,1.0
+Full test 2022-Oct 2026,12,46,AR (BIC),0.7921924606389737
+Full test 2022-Oct 2026,12,46,"ARIMA(1,0,1)",0.806444839340618
+Full test 2022-Oct 2026,12,46,VAR(2),0.7606196246768555
+Full test 2022-Oct 2026,12,46,Ridge (macro vars),0.7264545342507153
+Full test 2022-Oct 2026,12,46,Seasonal base-effect (SBE),1.0028701027014022
+Full test 2022-Oct 2026,12,46,Average of 5 benchmarks,0.7585887241412832
+Full test 2022-Oct 2026,12,46,Random-search agent (static),0.7642228266826098
+Full test 2022-Oct 2026,12,46,Random-search agent (adaptive),0.8019884500741555
+Full test 2022-Oct 2026,12,46,SARIMA airline on CPI index,0.829822445351447
+Full test 2022-Oct 2026,12,46,Unobserved components (local level),0.9999999999905913
+Full test 2022-Oct 2026,12,46,12-month average (Atkeson-Ohanian),0.8497780135411541
+Full test 2022-Oct 2026,12,46,Random forest,0.6415636257395926
+Full test 2022-Oct 2026,12,46,Gradient boosting,0.6791558658900984
+Full test 2022-Oct 2026,12,46,Constant 4% (RBI target),0.6957582973629692
+Full test 2022-Oct 2026,12,46,LLM agent A1,0.616723447340422
+Full test 2022-Oct 2026,12,46,LLM agent A2,0.6232162930809995
+Full test 2022-Oct 2026,12,46,LLM agent A3,0.6276279381114737
+Full test 2022-Oct 2026,12,46,LLM agent A4,0.650400882445235
+Full test 2022-Oct 2026,12,46,LLM agent ensemble (mean of runs),0.6207225005538675
+Ukraine shock (targets Feb-Dec 2022),1,11,Random walk,1.0
+Ukraine shock (targets Feb-Dec 2022),1,11,AR (BIC),1.0358236289165619
+Ukraine shock (targets Feb-Dec 2022),1,11,"ARIMA(1,0,1)",0.9542653224870975
+Ukraine shock (targets Feb-Dec 2022),1,11,VAR(2),0.8470900481747946
+Ukraine shock (targets Feb-Dec 2022),1,11,Ridge (macro vars),0.9845046006485161
+Ukraine shock (targets Feb-Dec 2022),1,11,Seasonal base-effect (SBE),0.9016200751667139
+Ukraine shock (targets Feb-Dec 2022),1,11,Average of 5 benchmarks,0.9194583708281749
+Ukraine shock (targets Feb-Dec 2022),1,11,Random-search agent (static),0.8862218693526804
+Ukraine shock (targets Feb-Dec 2022),1,11,Random-search agent (adaptive),0.8862218693526804
+Ukraine shock (targets Feb-Dec 2022),1,11,SARIMA airline on CPI index,0.7666950187479419
+Ukraine shock (targets Feb-Dec 2022),1,11,Unobserved components (local level),1.000000000024367
+Ukraine shock (targets Feb-Dec 2022),1,11,12-month average (Atkeson-Ohanian),2.087873802366649
+Ukraine shock (targets Feb-Dec 2022),1,11,Random forest,1.0392288412170727
+Ukraine shock (targets Feb-Dec 2022),1,11,Gradient boosting,1.0124516350887278
+Ukraine shock (targets Feb-Dec 2022),1,11,Constant 4% (RBI target),4.926982396672585
+Ukraine shock (targets Feb-Dec 2022),1,11,LLM agent A1,0.8229904814176485
+Ukraine shock (targets Feb-Dec 2022),1,11,LLM agent A2,0.7387529574324952
+Ukraine shock (targets Feb-Dec 2022),1,11,LLM agent A3,0.7562964200455697
+Ukraine shock (targets Feb-Dec 2022),1,11,LLM agent A4,0.7536855136986138
+Ukraine shock (targets Feb-Dec 2022),1,11,LLM agent ensemble (mean of runs),0.7531018382640098
+Ukraine shock (targets Feb-Dec 2022),3,9,Random walk,1.0
+Ukraine shock (targets Feb-Dec 2022),3,9,AR (BIC),1.13727861607673
+Ukraine shock (targets Feb-Dec 2022),3,9,"ARIMA(1,0,1)",1.0084825746721195
+Ukraine shock (targets Feb-Dec 2022),3,9,VAR(2),1.1318825930427059
+Ukraine shock (targets Feb-Dec 2022),3,9,Ridge (macro vars),1.2967575894496077
+Ukraine shock (targets Feb-Dec 2022),3,9,Seasonal base-effect (SBE),1.202468018523964
+Ukraine shock (targets Feb-Dec 2022),3,9,Average of 5 benchmarks,1.0565111198643027
+Ukraine shock (targets Feb-Dec 2022),3,9,Random-search agent (static),1.1483351731690463
+Ukraine shock (targets Feb-Dec 2022),3,9,Random-search agent (adaptive),1.1720096330208947
+Ukraine shock (targets Feb-Dec 2022),3,9,SARIMA airline on CPI index,1.0497847023150149
+Ukraine shock (targets Feb-Dec 2022),3,9,Unobserved components (local level),1.000000000003151
+Ukraine shock (targets Feb-Dec 2022),3,9,12-month average (Atkeson-Ohanian),1.317185903795389
+Ukraine shock (targets Feb-Dec 2022),3,9,Random forest,1.4975136094836692
+Ukraine shock (targets Feb-Dec 2022),3,9,Gradient boosting,1.8413300068855882
+Ukraine shock (targets Feb-Dec 2022),3,9,Constant 4% (RBI target),2.7979902333446773
+Ukraine shock (targets Feb-Dec 2022),3,9,LLM agent A1,1.0078866091246876
+Ukraine shock (targets Feb-Dec 2022),3,9,LLM agent A2,0.9815809514309671
+Ukraine shock (targets Feb-Dec 2022),3,9,LLM agent A3,1.0648354128780093
+Ukraine shock (targets Feb-Dec 2022),3,9,LLM agent A4,1.0628252801378804
+Ukraine shock (targets Feb-Dec 2022),3,9,LLM agent ensemble (mean of runs),1.0212769742652092
+Ukraine shock (targets Feb-Dec 2022),6,6,Random walk,1.0
+Ukraine shock (targets Feb-Dec 2022),6,6,AR (BIC),1.424093234018099
+Ukraine shock (targets Feb-Dec 2022),6,6,"ARIMA(1,0,1)",0.9861869722087094
+Ukraine shock (targets Feb-Dec 2022),6,6,VAR(2),1.574554574345094
+Ukraine shock (targets Feb-Dec 2022),6,6,Ridge (macro vars),1.8559012241821007
+Ukraine shock (targets Feb-Dec 2022),6,6,Seasonal base-effect (SBE),1.6088490941866347
+Ukraine shock (targets Feb-Dec 2022),6,6,Average of 5 benchmarks,1.222673736771448
+Ukraine shock (targets Feb-Dec 2022),6,6,Random-search agent (static),1.0711717791004773
+Ukraine shock (targets Feb-Dec 2022),6,6,Random-search agent (adaptive),1.0788386877538123
+Ukraine shock (targets Feb-Dec 2022),6,6,SARIMA airline on CPI index,1.028964425360721
+Ukraine shock (targets Feb-Dec 2022),6,6,Unobserved components (local level),1.0000000000156712
+Ukraine shock (targets Feb-Dec 2022),6,6,12-month average (Atkeson-Ohanian),1.2769093424408355
+Ukraine shock (targets Feb-Dec 2022),6,6,Random forest,1.3413238852454918
+Ukraine shock (targets Feb-Dec 2022),6,6,Gradient boosting,2.0783145917814188
+Ukraine shock (targets Feb-Dec 2022),6,6,Constant 4% (RBI target),2.739048335644057
+Ukraine shock (targets Feb-Dec 2022),6,6,LLM agent A1,0.8840492631580695
+Ukraine shock (targets Feb-Dec 2022),6,6,LLM agent A2,0.8597028819391913
+Ukraine shock (targets Feb-Dec 2022),6,6,LLM agent A3,0.9514568725301941
+Ukraine shock (targets Feb-Dec 2022),6,6,LLM agent A4,1.0295089989066055
+Ukraine shock (targets Feb-Dec 2022),6,6,LLM agent ensemble (mean of runs),0.9111790638098092
+Iran war (targets Mar-Oct 2026),1,8,Random walk,1.0
+Iran war (targets Mar-Oct 2026),1,8,AR (BIC),0.9030913390743165
+Iran war (targets Mar-Oct 2026),1,8,"ARIMA(1,0,1)",0.7177202081514659
+Iran war (targets Mar-Oct 2026),1,8,VAR(2),0.7281237128348481
+Iran war (targets Mar-Oct 2026),1,8,Ridge (macro vars),0.6665565072662636
+Iran war (targets Mar-Oct 2026),1,8,Seasonal base-effect (SBE),0.8873600914056404
+Iran war (targets Mar-Oct 2026),1,8,Average of 5 benchmarks,0.7281706515856521
+Iran war (targets Mar-Oct 2026),1,8,Random-search agent (static),0.8661152036416635
+Iran war (targets Mar-Oct 2026),1,8,Random-search agent (adaptive),0.8714970615401402
+Iran war (targets Mar-Oct 2026),1,8,SARIMA airline on CPI index,0.9263347504027292
+Iran war (targets Mar-Oct 2026),1,8,Unobserved components (local level),1.0000000000383433
+Iran war (targets Mar-Oct 2026),1,8,12-month average (Atkeson-Ohanian),5.121100921798341
+Iran war (targets Mar-Oct 2026),1,8,Random forest,0.4916783540810302
+Iran war (targets Mar-Oct 2026),1,8,Gradient boosting,0.6960875780881117
+Iran war (targets Mar-Oct 2026),1,8,Constant 4% (RBI target),2.448093027206874
+Iran war (targets Mar-Oct 2026),1,8,LLM agent A1,0.8374141303957622
+Iran war (targets Mar-Oct 2026),1,8,LLM agent A2,0.8100243292654132
+Iran war (targets Mar-Oct 2026),1,8,LLM agent A3,0.5861528655734016
+Iran war (targets Mar-Oct 2026),1,8,LLM agent A4,0.6766630987592427
+Iran war (targets Mar-Oct 2026),1,8,LLM agent ensemble (mean of runs),0.6749410883608638
+Iran war (targets Mar-Oct 2026),3,8,Random walk,1.0
+Iran war (targets Mar-Oct 2026),3,8,AR (BIC),0.7149001443817941
+Iran war (targets Mar-Oct 2026),3,8,"ARIMA(1,0,1)",0.5792508357306302
+Iran war (targets Mar-Oct 2026),3,8,VAR(2),0.6337419216651597
+Iran war (targets Mar-Oct 2026),3,8,Ridge (macro vars),0.9552071026187172
+Iran war (targets Mar-Oct 2026),3,8,Seasonal base-effect (SBE),0.5850212779218847
+Iran war (targets Mar-Oct 2026),3,8,Average of 5 benchmarks,0.7275026457898608
+Iran war (targets Mar-Oct 2026),3,8,Random-search agent (static),0.6062292365371295
+Iran war (targets Mar-Oct 2026),3,8,Random-search agent (adaptive),0.6052282373848601
+Iran war (targets Mar-Oct 2026),3,8,SARIMA airline on CPI index,0.39126803867810317
+Iran war (targets Mar-Oct 2026),3,8,Unobserved components (local level),1.0000000000142477
+Iran war (targets Mar-Oct 2026),3,8,12-month average (Atkeson-Ohanian),1.9642857622966983
+Iran war (targets Mar-Oct 2026),3,8,Random forest,0.6182673079922723
+Iran war (targets Mar-Oct 2026),3,8,Gradient boosting,0.4957787788153627
+Iran war (targets Mar-Oct 2026),3,8,Constant 4% (RBI target),0.8338206234236207
+Iran war (targets Mar-Oct 2026),3,8,LLM agent A1,0.621631366059316
+Iran war (targets Mar-Oct 2026),3,8,LLM agent A2,0.5271559829384264
+Iran war (targets Mar-Oct 2026),3,8,LLM agent A3,0.44117526270605306
+Iran war (targets Mar-Oct 2026),3,8,LLM agent A4,0.39280210393713405
+Iran war (targets Mar-Oct 2026),3,8,LLM agent ensemble (mean of runs),0.4883940960792152
+Iran war (targets Mar-Oct 2026),6,8,Random walk,1.0
+Iran war (targets Mar-Oct 2026),6,8,AR (BIC),0.4975833663951066
+Iran war (targets Mar-Oct 2026),6,8,"ARIMA(1,0,1)",0.3352514449545275
+Iran war (targets Mar-Oct 2026),6,8,VAR(2),0.3056448441437762
+Iran war (targets Mar-Oct 2026),6,8,Ridge (macro vars),0.6571106291024638
+Iran war (targets Mar-Oct 2026),6,8,Seasonal base-effect (SBE),0.6870200388523824
+Iran war (targets Mar-Oct 2026),6,8,Average of 5 benchmarks,0.5315432676766632
+Iran war (targets Mar-Oct 2026),6,8,Random-search agent (static),0.5154520822200579
+Iran war (targets Mar-Oct 2026),6,8,Random-search agent (adaptive),0.4638508322800766
+Iran war (targets Mar-Oct 2026),6,8,SARIMA airline on CPI index,0.21846318229247355
+Iran war (targets Mar-Oct 2026),6,8,Unobserved components (local level),1.000000000003968
+Iran war (targets Mar-Oct 2026),6,8,12-month average (Atkeson-Ohanian),0.9712346426466382
+Iran war (targets Mar-Oct 2026),6,8,Random forest,0.5310675995751696
+Iran war (targets Mar-Oct 2026),6,8,Gradient boosting,0.4323792014323654
+Iran war (targets Mar-Oct 2026),6,8,Constant 4% (RBI target),0.40655677543586144
+Iran war (targets Mar-Oct 2026),6,8,LLM agent A1,0.33835762004033954
+Iran war (targets Mar-Oct 2026),6,8,LLM agent A2,0.3475504296838197
+Iran war (targets Mar-Oct 2026),6,8,LLM agent A3,0.2948710408563375
+Iran war (targets Mar-Oct 2026),6,8,LLM agent A4,0.34052020537710076
+Iran war (targets Mar-Oct 2026),6,8,LLM agent ensemble (mean of runs),0.3246237033565821
+Iran war (targets Mar-Oct 2026),12,8,Random walk,1.0
+Iran war (targets Mar-Oct 2026),12,8,AR (BIC),0.3525735935902073
+Iran war (targets Mar-Oct 2026),12,8,"ARIMA(1,0,1)",0.38854344393534
+Iran war (targets Mar-Oct 2026),12,8,VAR(2),0.35286082793317725
+Iran war (targets Mar-Oct 2026),12,8,Ridge (macro vars),0.2999837062167532
+Iran war (targets Mar-Oct 2026),12,8,Seasonal base-effect (SBE),0.9979369380609655
+Iran war (targets Mar-Oct 2026),12,8,Average of 5 benchmarks,0.39036272758186136
+Iran war (targets Mar-Oct 2026),12,8,Random-search agent (static),0.35885180525239946
+Iran war (targets Mar-Oct 2026),12,8,Random-search agent (adaptive),0.38162511410314387
+Iran war (targets Mar-Oct 2026),12,8,SARIMA airline on CPI index,0.3416196932970064
+Iran war (targets Mar-Oct 2026),12,8,Unobserved components (local level),0.9999999999965571
+Iran war (targets Mar-Oct 2026),12,8,12-month average (Atkeson-Ohanian),0.5023075781696142
+Iran war (targets Mar-Oct 2026),12,8,Random forest,0.4490359493682875
+Iran war (targets Mar-Oct 2026),12,8,Gradient boosting,0.458579402616836
+Iran war (targets Mar-Oct 2026),12,8,Constant 4% (RBI target),0.33912134764077984
+Iran war (targets Mar-Oct 2026),12,8,LLM agent A1,0.32404393068373566
+Iran war (targets Mar-Oct 2026),12,8,LLM agent A2,0.3947401279028614
+Iran war (targets Mar-Oct 2026),12,8,LLM agent A3,0.3434060980243846
+Iran war (targets Mar-Oct 2026),12,8,LLM agent A4,0.38565911934468416
+Iran war (targets Mar-Oct 2026),12,8,LLM agent ensemble (mean of runs),0.3464987091440225

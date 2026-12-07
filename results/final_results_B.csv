@@ -1,0 +1,89 @@
+window,h,n,model,rel
+Origins Jan 2024-Oct 2026,1,33,SARIMA airline on CPI index,0.6199141604086643
+Origins Jan 2024-Oct 2026,1,33,Random forest,0.9985337172760747
+Origins Jan 2024-Oct 2026,1,33,AR (BIC),0.9364406260876248
+Origins Jan 2024-Oct 2026,1,33,"ARIMA(1,0,1)",0.9316158782898634
+Origins Jan 2024-Oct 2026,1,33,VAR(2),0.9964652454681785
+Origins Jan 2024-Oct 2026,1,33,Ridge (macro vars),0.9590432284755178
+Origins Jan 2024-Oct 2026,1,33,Average of 5 benchmarks,0.9379493004376859
+Origins Jan 2024-Oct 2026,1,33,LLM agent ensemble (mean of runs),0.5545833797562872
+Origins Jan 2024-Oct 2026,1,33,Post-shock LLM agent B1,0.5823339048789332
+Origins Jan 2024-Oct 2026,1,33,Post-shock LLM agent B2,0.5878853482586477
+Origins Jan 2024-Oct 2026,1,33,"Post-shock ensemble (B1,B2)",0.5656698797787629
+Origins Jan 2024-Oct 2026,3,31,SARIMA airline on CPI index,0.650658289991203
+Origins Jan 2024-Oct 2026,3,31,Random forest,1.0316822311041416
+Origins Jan 2024-Oct 2026,3,31,AR (BIC),0.9976719625960909
+Origins Jan 2024-Oct 2026,3,31,"ARIMA(1,0,1)",1.016018027025756
+Origins Jan 2024-Oct 2026,3,31,VAR(2),1.0318543376062272
+Origins Jan 2024-Oct 2026,3,31,Ridge (macro vars),1.03587459492583
+Origins Jan 2024-Oct 2026,3,31,Average of 5 benchmarks,0.985847762710883
+Origins Jan 2024-Oct 2026,3,31,LLM agent ensemble (mean of runs),0.5979219348894124
+Origins Jan 2024-Oct 2026,3,31,Post-shock LLM agent B1,0.6135573361972371
+Origins Jan 2024-Oct 2026,3,31,Post-shock LLM agent B2,0.5973892153511177
+Origins Jan 2024-Oct 2026,3,31,"Post-shock ensemble (B1,B2)",0.589788566972685
+Origins Jan 2024-Oct 2026,6,28,SARIMA airline on CPI index,0.7277277580041174
+Origins Jan 2024-Oct 2026,6,28,Random forest,0.9556655003050323
+Origins Jan 2024-Oct 2026,6,28,AR (BIC),0.9173000963682492
+Origins Jan 2024-Oct 2026,6,28,"ARIMA(1,0,1)",0.9632418541577398
+Origins Jan 2024-Oct 2026,6,28,VAR(2),0.9264599412458834
+Origins Jan 2024-Oct 2026,6,28,Ridge (macro vars),0.9492883613144353
+Origins Jan 2024-Oct 2026,6,28,Average of 5 benchmarks,0.914049458460008
+Origins Jan 2024-Oct 2026,6,28,LLM agent ensemble (mean of runs),0.6202698836675432
+Origins Jan 2024-Oct 2026,6,28,Post-shock LLM agent B1,0.6272691839982364
+Origins Jan 2024-Oct 2026,6,28,Post-shock LLM agent B2,0.6109279388624675
+Origins Jan 2024-Oct 2026,6,28,"Post-shock ensemble (B1,B2)",0.6056311415970825
+Origins Jan 2024-Oct 2026,12,22,SARIMA airline on CPI index,0.8913706336324392
+Origins Jan 2024-Oct 2026,12,22,Random forest,0.6301257389419287
+Origins Jan 2024-Oct 2026,12,22,AR (BIC),0.8073264014118667
+Origins Jan 2024-Oct 2026,12,22,"ARIMA(1,0,1)",0.8692032571620866
+Origins Jan 2024-Oct 2026,12,22,VAR(2),0.8045915924939342
+Origins Jan 2024-Oct 2026,12,22,Ridge (macro vars),0.6889896757516918
+Origins Jan 2024-Oct 2026,12,22,Average of 5 benchmarks,0.8001315185472909
+Origins Jan 2024-Oct 2026,12,22,LLM agent ensemble (mean of runs),0.5627586504993584
+Origins Jan 2024-Oct 2026,12,22,Post-shock LLM agent B1,0.6876764332561751
+Origins Jan 2024-Oct 2026,12,22,Post-shock LLM agent B2,0.5428830023703491
+Origins Jan 2024-Oct 2026,12,22,"Post-shock ensemble (B1,B2)",0.6097050016473987
+Iran war (targets Mar-Oct 2026),1,8,SARIMA airline on CPI index,0.9263347504027292
+Iran war (targets Mar-Oct 2026),1,8,Random forest,0.4916783540810302
+Iran war (targets Mar-Oct 2026),1,8,AR (BIC),0.9030913390743165
+Iran war (targets Mar-Oct 2026),1,8,"ARIMA(1,0,1)",0.7177202081514659
+Iran war (targets Mar-Oct 2026),1,8,VAR(2),0.7281237128348481
+Iran war (targets Mar-Oct 2026),1,8,Ridge (macro vars),0.6665565072662636
+Iran war (targets Mar-Oct 2026),1,8,Average of 5 benchmarks,0.7281706515856521
+Iran war (targets Mar-Oct 2026),1,8,LLM agent ensemble (mean of runs),0.6749410883608638
+Iran war (targets Mar-Oct 2026),1,8,Post-shock LLM agent B1,0.7608757387424704
+Iran war (targets Mar-Oct 2026),1,8,Post-shock LLM agent B2,0.7256751684439773
+Iran war (targets Mar-Oct 2026),1,8,"Post-shock ensemble (B1,B2)",0.7167609174524386
+Iran war (targets Mar-Oct 2026),3,8,SARIMA airline on CPI index,0.39126803867810317
+Iran war (targets Mar-Oct 2026),3,8,Random forest,0.6182673079922723
+Iran war (targets Mar-Oct 2026),3,8,AR (BIC),0.7149001443817941
+Iran war (targets Mar-Oct 2026),3,8,"ARIMA(1,0,1)",0.5792508357306302
+Iran war (targets Mar-Oct 2026),3,8,VAR(2),0.6337419216651597
+Iran war (targets Mar-Oct 2026),3,8,Ridge (macro vars),0.9552071026187172
+Iran war (targets Mar-Oct 2026),3,8,Average of 5 benchmarks,0.7275026457898608
+Iran war (targets Mar-Oct 2026),3,8,LLM agent ensemble (mean of runs),0.4883940960792152
+Iran war (targets Mar-Oct 2026),3,8,Post-shock LLM agent B1,0.3780636066432556
+Iran war (targets Mar-Oct 2026),3,8,Post-shock LLM agent B2,0.40585714518388444
+Iran war (targets Mar-Oct 2026),3,8,"Post-shock ensemble (B1,B2)",0.36907665431251657
+Iran war (targets Mar-Oct 2026),6,8,SARIMA airline on CPI index,0.21846318229247355
+Iran war (targets Mar-Oct 2026),6,8,Random forest,0.5310675995751696
+Iran war (targets Mar-Oct 2026),6,8,AR (BIC),0.4975833663951066
+Iran war (targets Mar-Oct 2026),6,8,"ARIMA(1,0,1)",0.3352514449545275
+Iran war (targets Mar-Oct 2026),6,8,VAR(2),0.3056448441437762
+Iran war (targets Mar-Oct 2026),6,8,Ridge (macro vars),0.6571106291024638
+Iran war (targets Mar-Oct 2026),6,8,Average of 5 benchmarks,0.5315432676766632
+Iran war (targets Mar-Oct 2026),6,8,LLM agent ensemble (mean of runs),0.3246237033565821
+Iran war (targets Mar-Oct 2026),6,8,Post-shock LLM agent B1,0.25948690241742417
+Iran war (targets Mar-Oct 2026),6,8,Post-shock LLM agent B2,0.25291887466571816
+Iran war (targets Mar-Oct 2026),6,8,"Post-shock ensemble (B1,B2)",0.2500215249594193
+Iran war (targets Mar-Oct 2026),12,8,SARIMA airline on CPI index,0.3416196932970064
+Iran war (targets Mar-Oct 2026),12,8,Random forest,0.4490359493682875
+Iran war (targets Mar-Oct 2026),12,8,AR (BIC),0.3525735935902073
+Iran war (targets Mar-Oct 2026),12,8,"ARIMA(1,0,1)",0.38854344393534
+Iran war (targets Mar-Oct 2026),12,8,VAR(2),0.35286082793317725
+Iran war (targets Mar-Oct 2026),12,8,Ridge (macro vars),0.2999837062167532
+Iran war (targets Mar-Oct 2026),12,8,Average of 5 benchmarks,0.39036272758186136
+Iran war (targets Mar-Oct 2026),12,8,LLM agent ensemble (mean of runs),0.3464987091440225
+Iran war (targets Mar-Oct 2026),12,8,Post-shock LLM agent B1,0.31218430307289785
+Iran war (targets Mar-Oct 2026),12,8,Post-shock LLM agent B2,0.28980969265124923
+Iran war (targets Mar-Oct 2026),12,8,"Post-shock ensemble (B1,B2)",0.300285276804504
